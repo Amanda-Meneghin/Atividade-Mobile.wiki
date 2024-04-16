@@ -7,4 +7,4 @@ Capa do jogo
  
 ![](https://github.com/Amanda-Meneghin/Atividade-Mobile/blob/main/img/gameplay1.jpg)<br>
 ![](https://github.com/Amanda-Meneghin/Atividade-Mobile/blob/main/img/gameplay2.jpg)<br>
-![Tela de Gameover](https://github.com/Amanda-Meneghin/Atividade-Mobile/blob/main/img/gameover.jpg)
+![Tela de Gameover](https://github.com/Amanda-Meneghin/Atividade-Mobile/blob/main/img/gameover.jpg)<br>
