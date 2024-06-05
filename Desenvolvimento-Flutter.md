@@ -53,8 +53,37 @@ A tela principal do jogo inclui um Drawer para navegação entre diferentes func
 
 ![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/57f25f02-feef-4692-8a79-35fdf2494c8f)
 
-6.
+6.Tela de Configurações: SettingsScreen
 
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/2b203422-ca89-4c9f-beee-01a59fb7d925)
+
+7.Tela de Estratégias: StrategiesScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/3452a4f3-ea27-4d7a-94f0-4e825c7c6954)
+
+8.Tela de Tutorial: TutorialScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/c8e151cb-4513-462e-b2cb-bce6d35ed604)
+
+9.Tela de Guia do Mar: SeaGuideScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/1e6c7a27-c5c3-46dc-a80f-a566b81ca6f5)
+
+10.Tela de Eventos: EventsScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/5b1cef76-9d57-4f93-a91a-c41ab22146c5)
+
+11. Tela de Compras: PurchasesScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/a7bd33b0-74d0-4ab3-bd33-6324b2b06ee8)
+
+12.Tela de Mapas: MapsScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/998502f5-a90d-468a-b4f6-290e3f1d326b)
+
+13.Tela de Estatísticas: StatisticsScreen
+
+![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/0525ffa8-66d5-4950-8499-c8bc2b79afba)
 
 
 
