@@ -1,9 +1,9 @@
-### Visão geral
+## Visão geral
 
 A estrutura do aplicativo consiste em várias telas que oferecem funcionalidades como estatísticas do usuário, informações sobre o jogo, notificações, entre outras.
 
 
-### Estrutura
+## Estrutura
 
 O projeto é composto por várias telas (StatelessWidget), cada uma representando uma funcionalidade específica do aplicativo.
 
