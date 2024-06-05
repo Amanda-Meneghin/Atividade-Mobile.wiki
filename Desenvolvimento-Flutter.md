@@ -30,7 +30,7 @@ A tela principal do jogo inclui um Drawer para navegação entre diferentes func
 ![image](https://github.com/Amanda-Meneghin/Atividade-Mobile/assets/128002239/21ed99ac-324c-4cd3-a323-156f9d458c8c)
 
 
-##Telas mais específicas
+## Telas mais específicas
 
 
 1. Tela de Estatísticas do Usuário: UserStatisticsScreen
